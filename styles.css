@@ -1,0 +1,103 @@
+/* TODO: Make this responsive! */
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face, serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+p {
+    margin: 30px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        background: #ffe4c4;
+        text-align: center;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    .size2,
+    .size3 {
+        display: none;
+
+    }
+
+    p {
+        margin: 1px;
+
+    }
+}
+
+@media screen and (min-width: 481px) and (max-width: 960px) {
+    header img {
+        margin: 0 auto;
+        size: 2.0rem;
+    }
+
+    h1 {
+        background: white;
+    }
+
+    section div {
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+    }
+
+    p {
+        display: block;
+
+    }
+}
+
+@media screen and (min-width: 961px) {
+
+    header img {
+        margin: 0 auto;
+        size: 2.0rem;
+    }
+
+
+    section {
+        background: #cd5c5c;
+        padding-bottom: 15px;
+        margin-bottom: 10px;
+    }
+
+    section h1 {
+        color: white;
+        border-bottom: none;
+    }
+
+    article h1 {
+        background: white;
+    }
+
+    div {
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+    }
+
+}
